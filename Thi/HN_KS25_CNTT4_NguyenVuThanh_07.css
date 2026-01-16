@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+    background-color: #2c3e50;
+    width: 100%;
+    height: 60px;
+    text-align: center;
+    padding-top: 20px;
+    position:fixed;
+}
+
+.header a {
+    font-size: larger;
+    color: aliceblue;
+    text-decoration: none;
+    margin: 10px;
+    transition: 0.5s;
+}
+
+.header a:hover {
+    color:#3498db;
+}
+
+.hero{
+    background: #2c3e50;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.herotext1 {
+    color: white;
+    font-size:50px;
+    margin-bottom: 30px;
+}
+
+.herotext2 {
+    color: white;
+    font-size:20px;
+}
+
+.herobutton{
+    margin-top: 60px;
+}
+
+.btn1 {
+    text-decoration: none;
+    padding: 13px 40px;
+    margin: 0 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    background-color: #3498db;
+    color: #fff;
+    border: 0px solid ;
+}
+
+.btn1:hover{
+    background-color: #3498db;
+    transform: translateY(-5px);
+}
+
+.btn2 { 
+    text-decoration: none;
+    padding: 13px 40px;
+    margin: 0 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    background-color: #2c3e50;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn2:hover {
+    background-color:white;
+    color: #3498db;
+}
+
+.introduction {
+    padding: 60px 200px;
+    background-color: white;
+}
+
+.introtext {
+    font-size: 30px;
+    color: #3498db;
+    margin-bottom: 10px;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+}
+
+.introcontent {
+    padding: 20px 0;
+}
+
+.introwork{
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #2c3e50;
+    opacity:0.9;
+}
+
+.introwork strong {
+    color: #3498db;
+}
+
+.introcontent {
+    font-size: 15px;
+    line-height: 2;
+    color: #555;
+    margin-top: 20px;
+    text-align:justify;
+}
+
+.productext{
+    text-align: center;
+    font-size: 40px;
+}
+
+.productslist {
+    width: 100%;
+    padding: 50px 150px 50px 150px;
+    border-radius: 10px;
+}
+
+.productitem {
+    padding: 30px;
+    transition:  0.3s ease;
+    border-radius: 5px;
+}
+
+.productitem:hover {
+    background-color: #e4e4e4ab;
+}
+
+.emoji {
+    font-size: 40px;
+}
+
+.productinfo .newprice {
+    color: #3498db;
+    font-weight: bold;
+}
+
+.productinfo .oldprice {
+    color: #95a5a6;
+    text-decoration: line-through;
+    margin-left: 10px;
+    font-weight: normal;
+}
+
+.pricetitle {
+    text-align: center;
+    font-size: 40px;
+    padding-bottom: 50px;
+}
+.tableprice {
+    padding: 50px 150px 50px 150px;
+}
+
+.pricetable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pricetable thead {
+    background-color: #2c3e50;
+    color: white;
+}
+
+.pricetable th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.pricetable td {
+    padding: 15px;
+    border-bottom: 1px solid gray;
+}
+
+.pricetable .sale {
+    color: #3498db;
+    font-weight: bold;
+}
+
+.pricetable .save {
+    color: #3498db;
+    font-weight: bold;
+}
+
+
+.contacttitle {
+    text-align: center;
+    font-size: 40px;
+    padding-bottom: 60px;
+}
+.contact {
+    padding: 70px;
+}
+
+.contact-form {
+    width: 50%;
+    margin: 0 auto;
+}
+
+.form-input, .form-textarea {
+    width: 100%;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.form-textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.footer {
+    width: 100%;
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    height: 60px;
+    text-align: center;
+}
+
+.footer-text {
+    font-size: 14px;
+    color: white;
+}
+
+.footer-text a {
+    color: #f39c12;
+    text-decoration: none;
+}
